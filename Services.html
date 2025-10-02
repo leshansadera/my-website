@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+    <title>HOME</title>
+    <style>
+        .logo {
+            height: 50px;
+            width: 50px;
+            margin-right: 10px;
+            border-radius: 50%;
+        }
+        .hero {
+            text-align: center;
+            padding: 50px;
+        }
+        header { 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            padding: 10px 20px; 
+            background-color: #56bd53; 
+
+        }
+        nav { 
+            display: flex; 
+            justify-content: flex-end;
+            align-items: center; 
+        }
+        nav ul { 
+            list-style: none; 
+            display: flex; 
+            gap: 15px; 
+            float: right;
+            
+        }
+        nav ul li a { 
+            text-decoration: none; 
+            color: white; 
+            font-weight: bold;
+            padding: 200px 30px;
+            margin-right: 10px;
+            border-radius: 50px;
+            flex-direction: column-reverse
+
+        }
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #6e5794;
+            height: 100vh;
+        }
+        section {
+            padding: 20px;
+            text-align: center;
+            color: white;
+            background-color: #cca374;
+            text-transform: uppercase;
+        }
+    </style>
+    <link rel="stylesheet" href="styles.css">
+ </head>
+ <body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="Home.html" >Home</a></li>
+                <li><a href="About.html">About</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+                <li><a href="Services.html"class="active">Services</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section>
+        <h1>we provide the following services: </h1>
+        <p>1.ticketing<br>
+           2.merchandise<br>
+           3.match updates<br>
+           4.newsletters<br>
+           5.memberships<br>
+        <button>continue</button>
+    </section>
+    <footer>
+        <p>&copy; 2024 My Engineering Project at chuka university. All rights reserved.</p>
+ </body>
+</html>

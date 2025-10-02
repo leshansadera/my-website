@@ -1,0 +1,2 @@
+function showAlert() {alert("Vipers Football Club is committed to building discipline, teamwork and respect among players while promoting football as a fun and competitive sport. All members are expected to attend training regularly, arrive on time and wear the correct kit with safety gear. Respect for referees, coaches, teammates and opponents is a must, while abusive language, violence and misconduct are not tolerated. Parents and supporters are encouraged to provide positive support, creating a safe and welcoming environment for everyone");
+}
